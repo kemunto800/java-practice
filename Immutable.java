@@ -16,8 +16,8 @@ public class Immutable {
         Human obj=new Human();
           //obj.age=11;
          //obj.name="divie";
-        System.out.println(obj.getAge());
-        System.out.println(obj.getName());
+        System.out.println( obj.getName()+":"+obj.getAge());
+     
 
     }
     
