@@ -29,11 +29,12 @@ public class StudentArray {
         students[0]=s1;
         students[1]=s2;
         students[2]=s3;
-        for(int i=0;i<students.length;i++)
+        //for(int i=0;i<students.length;i++)
+        for(Student s:students)
         {
-            System.out.println(students[i].name);
-            System.out.println(students[i].rollno);
-            System.out.println(students[i].marks);
+            //System.out.println(students[i].name);
+            //System.out.println(students[i].rollno);
+            System.out.println(s.name +":"+s.rollno+" "+s.marks);
         }
 
 
