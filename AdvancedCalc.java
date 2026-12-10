@@ -1,4 +1,6 @@
-    public class AdvancedCalc extends Calc  {
+package other.tools; 
+
+public class AdvancedCalc extends Calc  {
 
         public static void main(String[] args) {
             AdvancedCalc obj= new AdvancedCalc();
